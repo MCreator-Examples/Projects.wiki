@@ -4,16 +4,16 @@
 * Drivable cars fuel system
 * Thirst bar
 * Typing text like NWTG Automation
-* Entitles with baby models.
+* Entites with baby models.
 * Entities Don't attack when wearing armor.
 * Torches that burn out over time
 * Lanterns that use fuel to stay on.
 * Magnet Item that pulls entities toward the player.
 * Static Structures Structures that spawn at the same location in every world.
-* AI Conditions
+* AI Condiitions
 * Custom Raids
 * Strider like entities that can transport players in lava.
-* multiple ambient sounds for mobs.
+* multiple ambieant sounds for mobs.
 * Quiver item
 * Terrain detail using structure spawning script.
 * Jetpack with fuel
@@ -22,7 +22,7 @@
 * Item use delay.
 * Berry Bush
 * Beehives
-* Pumpkins and Melons
+* Pumpkins and Mellons
 * Egg Laying entities.
 * Throwable items like snowballs
 * Change block based on what block is below it.
@@ -33,6 +33,8 @@
 * Crossbow range item.
 * Shotgun range item
 * Flying pets
+* Flying creatures
+* Flying mobs (like phantoms)
 * Enchantment table
 * Banners (static images)
 * Retinal (eye) scanner
@@ -43,10 +45,19 @@
 * Remove status effects.
 * Fluid / XP storage / taps
 * Explosive tools
-* Forge Energy
-* Snake Entity Tutorial
-* Custom Stairs
-* Connected Blocks (like Optifine)
+* Forge energy
+* Snake entity tutorial
+* Connected blocks (like Optifine)
+* Fruit trees
+* Arcade machine
+* Custom mob raids
+* Transoform entities when struck by lightning.
+* Vine blocks like normal vines.
+* Loot bags
+* Items that hold forge energy.
+* Custom villager professions and and jobsite blocks.
+* Custom sheep colors.
+* Block/Item like shulker boxes.
 
 # MCreator Tutorial Updates
 * Update Custom Torches
@@ -57,8 +68,9 @@
 # MCreator Guides
 * Blockbench Block texturing tutorial
 * Blockbench How to make items
-* Blockbench How to make projectiles.
+* Blockbench: How to make projectiles.
 * Blockbench 3D armor tutorials
+* Blockbench: Overlay textures for mobs.
 * Animating textures
 * Entity glowing textures
 * Time Blocks
